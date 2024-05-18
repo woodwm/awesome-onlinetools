@@ -24,6 +24,8 @@
 * [remove bg](https://www.remove.bg/) - Remove image background.
 * [Slazzer](https://www.slazzer.com/) - Remove image background automatically and personally.
 * [搞定设计智能抠图](https://www.gaoding.com/koutu) - Remove image background, support JPG and PNG < 10MB (Chinese).
+* [Pic Smaller (图小小)](https://txx.cssrefs.com/) - 基于 Webassembly 的浏览器端图片压缩，支持JPEG, PNG, WebP and GIF.
+
 
 ## Icon
 
